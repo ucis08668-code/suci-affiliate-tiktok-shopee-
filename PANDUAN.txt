@@ -1,0 +1,22 @@
+SUCI AFFILIATE TIKTOK SHOPEE — PAKET WEBSITE AWAL
+
+Upload ke root repository:
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon.svg
+
+Produk dan URL pada katalog masih CONTOH. Ganti dengan tautan affiliate milik sendiri sebelum membagikan website. Paket ini adalah katalog statis; belum memiliki login anggota, database, dashboard admin aman, atau pelacakan komisi.
+
+Publikasi GitHub Pages:
+1. Buat repository publik.
+2. Upload keempat file ke root repository.
+3. Buka Settings > Pages.
+4. Pada Build and deployment, pilih Deploy from a branch.
+5. Pilih branch main dan folder /(root), lalu Save.
+6. Setelah publikasi selesai, gunakan alamat Visit site.
+
+Aplikasi HP:
+Setelah website tersedia melalui HTTPS, buka di Chrome Android > menu ⋮ > Tambahkan ke layar utama atau Instal aplikasi jika tersedia.
+
+Jangan simpan password, OTP, atau data pribadi di repository publik. Patuhi ketentuan program affiliate TikTok Shop dan Shopee.
